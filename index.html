@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet&Style</title>
+
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+
+<!-- HEADER -->
+
+<header class="bg-pink-500 text-white">
+
+    <div class="container mx-auto flex flex-col md:flex-row justify-between items-center p-4">
+
+        <h1 class="text-3xl font-bold">
+            Pet&Style
+        </h1>
+
+        <nav>
+
+            <ul class="flex gap-6 mt-4 md:mt-0">
+
+                <li>
+                    <a href="#home" class="hover:text-yellow-300">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#produtos" class="hover:text-yellow-300">
+                        Produtos
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#depoimentos" class="hover:text-yellow-300">
+                        Depoimentos
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#contato" class="hover:text-yellow-300">
+                        Contato
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </div>
+
+</header>
+
+<!-- HOME -->
+
+<section id="home" class="container mx-auto px-4 py-12">
+
+    <div class="flex flex-col lg:flex-row items-center gap-8">
+
+        <div class="lg:w-1/2">
+
+            <h2 class="text-4xl font-bold mb-4">
+                Estilo e conforto para seu melhor amigo
+            </h2>
+
+            <p class="text-lg mb-6">
+                Na Pet&Style você encontra produtos exclusivos para cães e gatos,
+                unindo conforto, qualidade e muito estilo para o seu pet.
+            </p>
+
+            <a href="#produtos"
+                class="bg-pink-500 text-white px-6 py-3 rounded-lg hover:bg-pink-600">
+
+                Ver Produtos
+
+            </a>
+
+        </div>
+
+        <div class="lg:w-1/2">
+
+            <img
+                src="imagens/home.jpg"
+                alt="Pet feliz"
+                class="w-full rounded-xl shadow-lg">
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PRODUTOS -->
+
+<section id="produtos" class="bg-white py-12">
+
+    <div class="container mx-auto px-4">
+
+        <h2 class="text-3xl font-bold text-center mb-10">
+            Produtos em Destaque
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+            <div class="bg-gray-100 rounded-xl shadow-md p-4">
+
+                <img
+                    src="imagens/cama.jpg"
+                    alt="Caminha para pet"
+                    class="rounded-lg mb-4">
+
+                <h3 class="text-xl font-semibold">
+                    Caminha Premium
+                </h3>
+
+                <p class="my-2">
+                    Conforto máximo para seu pet descansar.
+                </p>
+
+                <span class="font-bold text-pink-500">
+                    R$ 149,90
+                </span>
+
+            </div>
+
+            <div class="bg-gray-100 rounded-xl shadow-md p-4">
+
+                <img
+                    src="imagens/brinquedo.jpg"
+                    alt="Brinquedo para pet"
+                    class="rounded-lg mb-4">
+
+                <h3 class="text-xl font-semibold">
+                    Brinquedo Interativo
+                </h3>
+
+                <p class="my-2">
+                    Diversão garantida para cães e gatos.
+                </p>
+
+                <span class="font-bold text-pink-500">
+                    R$ 39,90
+                </span>
+
+            </div>
+
+            <div class="bg-gray-100 rounded-xl shadow-md p-4">
+
+                <img
+                    src="imagens/coleira.jpg"
+                    alt="Coleira para pet"
+                    class="rounded-lg mb-4">
+
+                <h3 class="text-xl font-semibold">
+                    Coleira Fashion
+                </h3>
+
+                <p class="my-2">
+                    Elegância e segurança para passeios.
+                </p>
+
+                <span class="font-bold text-pink-500">
+                    R$ 59,90
+                </span>
+
+            </div>
+
+            <div class="bg-gray-100 rounded-xl shadow-md p-4">
+
+                <img
+                    src="imagens/roupa.jpg"
+                    alt="Roupa para pet"
+                    class="rounded-lg mb-4">
+
+                <h3 class="text-xl font-semibold">
+                    Roupa Estilosa
+                </h3>
+
+                <p class="my-2">
+                    Muito charme para qualquer ocasião.
+                </p>
+
+                <span class="font-bold text-pink-500">
+                    R$ 79,90
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- DEPOIMENTOS -->
+
+<section id="depoimentos" class="py-12">
+
+    <div class="container mx-auto px-4">
+
+        <h2 class="text-3xl font-bold text-center mb-10">
+            O que nossos clientes dizem
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+            <div class="bg-white p-6 rounded-xl shadow">
+
+                <p>
+                    "Meu cachorro adorou a caminha nova!"
+                </p>
+
+                <strong class="block mt-4">
+                    Ana Paula
+                </strong>
+
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow">
+
+                <p>
+                    "Produtos lindos e de ótima qualidade."
+                </p>
+
+                <strong class="block mt-4">
+                    Carlos Mendes
+                </strong>
+
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow">
+
+                <p>
+                    "Entrega rápida e excelente atendimento."
+                </p>
+
+                <strong class="block mt-4">
+                    Mariana Silva
+                </strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTATO -->
+
+<section id="contato" class="bg-white py-12">
+
+    <div class="container mx-auto px-4">
+
+        <h2 class="text-3xl font-bold text-center mb-8">
+            Contato
+        </h2>
+
+        <div class="max-w-xl mx-auto">
+
+            <p class="mb-2">
+                📧 contato@petestyle.com
+            </p>
+
+            <p class="mb-6">
+                📞 (11) 99999-9999
+            </p>
+
+            <form class="flex flex-col gap-4">
+
+                <input
+                    type="text"
+                    placeholder="Seu nome"
+                    class="border rounded-lg p-3">
+
+                <input
+                    type="email"
+                    placeholder="Seu e-mail"
+                    class="border rounded-lg p-3">
+
+                <textarea
+                    rows="5"
+                    placeholder="Sua mensagem"
+                    class="border rounded-lg p-3"></textarea>
+
+                <button
+                    type="submit"
+                    class="bg-pink-500 text-white py-3 rounded-lg hover:bg-pink-600">
+
+                    Enviar
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer class="bg-pink-500 text-white text-center py-4">
+
+    <p>
+        © 2025 Pet&Style - Todos os direitos reservados.
+    </p>
+
+</footer>
+
+
+</body>
+
+</html>
